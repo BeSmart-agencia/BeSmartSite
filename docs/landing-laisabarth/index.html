@@ -59,7 +59,7 @@
 
   /* ---------- HERO ---------- */
   .hero{overflow:hidden}
-  .hero-foto{position:relative;margin:0 calc(-1 * var(--gutter));overflow:hidden}
+  .hero-foto{position:relative;margin:0 calc(-1 * var(--gutter));overflow:hidden;-webkit-mask-image:radial-gradient(135% 118% at 50% 30%,#000 48%,rgba(0,0,0,0) 85%);mask-image:radial-gradient(135% 118% at 50% 30%,#000 48%,rgba(0,0,0,0) 85%)}
   .hero-foto img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:center 16%;transform:scale(1.09) translateY(var(--py,0px));will-change:transform}
   .hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 44%,rgba(9,9,15,.5) 70%,var(--bg) 100%)}
   .hero-foto::before{content:"";position:absolute;inset:0;z-index:1;mix-blend-mode:soft-light;background:linear-gradient(130deg,rgba(236,38,143,.5),transparent 55%,rgba(168,85,247,.45))}
@@ -67,6 +67,7 @@
   .hero h1{font-size:clamp(2.5rem,12vw,4.6rem);font-weight:800;margin:14px 0 10px;letter-spacing:-.03em}
   .hero .sub{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.15rem,4.5vw,1.5rem);font-weight:700;color:#fff}
   .hero .desc{color:var(--ink-soft);margin:16px 0 24px;max-width:34rem;font-size:1.04rem}
+  .hero h1,.hero .sub{text-shadow:0 2px 28px rgba(9,9,15,.55)}
   .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
   .chip{font-family:'Plus Jakarta Sans',sans-serif;font-size:.8rem;font-weight:700;color:#fff;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:8px 15px;transition:border-color .25s,transform .25s}
   .chip:hover{border-color:rgba(255,95,168,.6);transform:translateY(-2px)}
@@ -118,12 +119,8 @@
   .mapa .acompanha a{font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;border-bottom:1.5px solid rgba(236,38,143,.5)}
 
   /* ---------- SOBRE ---------- */
-  .fotos{position:relative;margin:34px 0 86px}
-  .fotos .principal{width:84%;border-radius:var(--raio);aspect-ratio:4/5;object-fit:cover;box-shadow:0 30px 70px rgba(0,0,0,.5)}
-  .fotos .principal::selection{background:transparent}
-  .fotos .moldura{position:relative;width:84%;border-radius:calc(var(--raio) + 4px);padding:0}
-  .fotos .segunda{position:absolute;right:0;bottom:-46px;width:46%;border-radius:18px;border:5px solid var(--bg);transform:rotate(3deg);box-shadow:0 22px 50px rgba(168,85,247,.3);aspect-ratio:4/5;object-fit:cover;transition:transform .5s ease}
-  .fotos:hover .segunda{transform:rotate(1deg) translateY(-4px)}
+  .fotos{margin:34px 0 10px;display:flex;justify-content:center}
+  .fotos img{width:min(430px,92%);aspect-ratio:4/5;object-fit:cover;object-position:center 16%;filter:drop-shadow(0 26px 60px rgba(168,85,247,.3));-webkit-mask-image:radial-gradient(125% 122% at 50% 34%,#000 44%,rgba(0,0,0,0) 84%);mask-image:radial-gradient(125% 122% at 50% 34%,#000 44%,rgba(0,0,0,0) 84%)}
   .sobre p{margin-bottom:18px;font-size:1.04rem;color:var(--ink-soft)}
   .sobre p strong{color:#fff}
   .sobre .destaque{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.3rem;font-weight:700;line-height:1.45;color:#fff;padding:24px;margin:28px 0;border-radius:18px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(236,38,143,.12),rgba(168,85,247,.08));position:relative}
@@ -167,8 +164,7 @@
     .hero-foto::after{background:linear-gradient(to top,rgba(9,9,15,.4),transparent 45%);border-radius:26px}
     .hero-foto::before{border-radius:26px}
     .hero-texto{order:1;margin-top:0;padding:40px 0}
-    .fotos .principal{width:70%}
-    .fotos .segunda{width:38%}
+    .fotos img{width:min(360px,58%)}
   }
 
   /* ---------- MOVIMENTO ---------- */
@@ -285,8 +281,7 @@
     <p class="eyebrow" data-reveal>Sobre mim</p>
     <h2 class="sec-titulo" data-reveal>Desenvolvedora,<br>mãe de dois e <em>curiosa</em> por natureza</h2>
     <div class="fotos" data-reveal>
-      <img class="principal" src="/laisabarth/laisa-escritorio-oculos.jpg" alt="Laisa no escritório, de óculos, em frente ao teclado" width="960" height="1200" loading="lazy">
-      <img class="segunda" src="/laisabarth/laisa-escritorio-fone.jpg" alt="Laisa no escritório, de fone, sorrindo" width="960" height="1200" loading="lazy">
+      <img src="/laisabarth/laisa-escritorio-fone.jpg" alt="Laisa no escritório, de fone, sorrindo" width="960" height="1200" loading="lazy">
     </div>
     <p data-reveal>Sou empreendedora, desenvolvedora de sistemas, mãe de dois e estou na reta final da faculdade de <strong>Sistemas de Informação</strong>. Também estudo para concurso e pratico boxe — então, por aqui, a rotina tem de tudo um pouco. 😂</p>
     <p data-reveal>Meu cérebro de desenvolvedora tem uma mania: sempre que encontro uma tarefa repetitiva ou um processo complicado, começo a pensar se existe uma maneira mais simples de fazer aquilo.</p>
