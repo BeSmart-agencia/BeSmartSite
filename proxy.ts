@@ -4,23 +4,27 @@ import { supabase } from "@/app/lib/supabase";
 const ROOT_DOMAINS = ["besmart.com.br", "www.besmart.com.br", "localhost:3000"];
 const SUBDOMAIN_SUFFIX = ".besmart.com.br";
 
-// Landing pages estáticas (HTML próprio em /public), servidas por subdomínio.
-// Mapeia o host -> pasta dentro de /public. Precisa vir ANTES da regra
-// genérica de subdomínio (que roteia para /lp/<slug> via Supabase).
-const STATIC_LP_HOSTS: Record<string, string> = {
-  "laisabarth.besmart.com.br": "/laisabarth",
-};
+// Landing estática da Laisa (HTML próprio em /public/laisabarth). Funciona em
+// dois formatos, sem depender de banco:
+//  - caminho:    besmartpubli.com.br/laisabarth
+//  - subdomínio: laisabarth.besmartpubli.com.br (requer DNS apontando p/ Vercel)
+// Precisa vir ANTES da regra genérica de subdomínio (/lp/<slug> via Supabase).
+const LAISA_HOST = "laisabarth.besmartpubli.com.br";
 
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const host = request.headers.get("host") ?? "";
 
-  const staticLpDir = STATIC_LP_HOSTS[host];
-  if (staticLpDir) {
-    // "/" serve o index.html da landing; os assets (imagens) já moram em
-    // /public/<dir>/... e são entregues direto, então deixa passar.
+  // Acesso por caminho: /laisabarth -> serve o index.html da pasta estática.
+  // (As imagens usam caminho absoluto /laisabarth/... e são servidas direto.)
+  if (pathname === "/laisabarth" || pathname === "/laisabarth/") {
+    return NextResponse.rewrite(new URL("/laisabarth/index.html", request.url));
+  }
+
+  // Acesso por subdomínio: a raiz do host serve a mesma landing.
+  if (host === LAISA_HOST) {
     if (pathname === "/") {
-      return NextResponse.rewrite(new URL(`${staticLpDir}/index.html`, request.url));
+      return NextResponse.rewrite(new URL("/laisabarth/index.html", request.url));
     }
     return NextResponse.next();
   }
