@@ -4,9 +4,26 @@ import { supabase } from "@/app/lib/supabase";
 const ROOT_DOMAINS = ["besmart.com.br", "www.besmart.com.br", "localhost:3000"];
 const SUBDOMAIN_SUFFIX = ".besmart.com.br";
 
+// Landing pages estáticas (HTML próprio em /public), servidas por subdomínio.
+// Mapeia o host -> pasta dentro de /public. Precisa vir ANTES da regra
+// genérica de subdomínio (que roteia para /lp/<slug> via Supabase).
+const STATIC_LP_HOSTS: Record<string, string> = {
+  "laisabarth.besmart.com.br": "/laisabarth",
+};
+
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const host = request.headers.get("host") ?? "";
+
+  const staticLpDir = STATIC_LP_HOSTS[host];
+  if (staticLpDir) {
+    // "/" serve o index.html da landing; os assets (imagens) já moram em
+    // /public/<dir>/... e são entregues direto, então deixa passar.
+    if (pathname === "/") {
+      return NextResponse.rewrite(new URL(`${staticLpDir}/index.html`, request.url));
+    }
+    return NextResponse.next();
+  }
 
   if (pathname.startsWith("/admin/login")) return NextResponse.next();
 

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laisa Barth — Tecnologia, automação e vida real</title>
+<meta name="description" content="Oi, eu sou a Laisa! Desenvolvo sistemas, automatizo processos e compartilho como uso IA e tecnologia na prática. Mãe de 2, TI na reta final e concurseira.">
+<meta property="og:title" content="Laisa Barth — Tecnologia, automação e vida real">
+<meta property="og:description" content="Sistemas, automações e IA na prática, sem complicar o que já é complicado.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/laisabarth/laisa-perfil.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='800' fill='%23EC268F' text-anchor='middle'%3ELB%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --preto:#111111; --pink:#EC268F; --pink-claro:#FF5FA8;
+    --branco:#FFFFFF; --off:#F5F2EE; --cinza:#D9D9D9;
+    --verde:#0C3527; --verde-claro:#B9E986; --verde-texto:#DCEFE2;
+    --texto:#26221F; --texto-suave:#6B645C;
+    --raio:22px;
+    --gutter:clamp(20px,6vw,24px);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  html,body{overflow-x:clip}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--texto);background:var(--off);line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.display{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.12;letter-spacing:-.02em}
+  img{display:block;max-width:100%;height:auto}
+  a{-webkit-tap-highlight-color:transparent}
+  a:focus-visible{outline:3px solid var(--pink-claro);outline-offset:3px;border-radius:6px}
+  a{text-decoration:none}
+  .wrap{width:100%;max-width:680px;margin:0 auto;padding:0 var(--gutter)}
+  .eyebrow{font-family:'Plus Jakarta Sans',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+  section{padding:clamp(56px,12vw,76px) 0}
+  .sec-titulo{font-size:clamp(1.75rem,7.5vw,2.6rem);font-weight:800;margin:14px 0 18px;overflow-wrap:break-word}
+  .sec-titulo em{font-style:italic;color:var(--pink)}
+
+  /* ---------- HERO ---------- */
+  .hero{background:var(--preto);color:var(--branco);overflow:hidden}
+  .hero-foto{position:relative;margin:0 calc(-1 * var(--gutter));overflow:hidden}
+  .hero-foto img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:center 18%;transform:scale(1.09) translateY(var(--py,0px));will-change:transform}
+  .hero-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 52%,rgba(17,17,17,.55) 78%,var(--preto) 100%)}
+  .hero-texto{position:relative;margin-top:-64px;padding-bottom:64px}
+  .hero .eyebrow{color:var(--pink-claro)}
+  .hero h1{font-size:clamp(2.35rem,11vw,4.2rem);font-weight:800;margin:12px 0 10px}
+  .hero h1 em{font-style:italic;color:var(--pink)}
+  .hero .sub{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.15rem,4.5vw,1.45rem);font-weight:700;color:#fff}
+  .hero .desc{color:#CFC9C2;margin:16px 0 22px;max-width:34rem;font-size:1.02rem}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
+  .chip{font-family:'Plus Jakarta Sans',sans-serif;font-size:.8rem;font-weight:700;color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:7px 14px}
+  .chip b{color:var(--pink-claro);font-weight:800}
+  .botoes{display:flex;flex-direction:column;gap:12px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1rem;line-height:1.3;border-radius:999px;padding:15px 24px;transition:transform .25s ease,background .25s ease,box-shadow .25s ease,border-color .25s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-pink{background:var(--pink);color:#fff}
+  .btn-pink:hover{background:#d11a7d;transform:translateY(-2px);box-shadow:0 14px 28px rgba(236,38,143,.32)}
+  .btn-linha{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+  .btn-linha:hover{border-color:#fff;transform:translateY(-2px);background:rgba(255,255,255,.06)}
+  .hero .frase{margin-top:26px;font-size:.95rem;color:#9d968d;font-style:italic}
+
+  /* ---------- PRODUTO / SKILLS (verde) ---------- */
+  .produto{background:var(--verde);color:#fff;position:relative;overflow:hidden}
+  .produto::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(185,233,134,.16),transparent 65%);top:-220px;right:-180px;pointer-events:none}
+  .produto .wrap{position:relative}
+  .produto .eyebrow{color:var(--verde-claro)}
+  .produto .sec-titulo{color:#fff}
+  .produto .sec-titulo em{color:var(--verde-claro)}
+  .produto-capa{width:min(340px,84%);margin:30px auto 34px;border-radius:18px;transform:rotate(-2deg);box-shadow:0 30px 60px rgba(0,0,0,.45);transition:transform .5s ease}
+  .produto-capa:hover{transform:rotate(-.5deg) scale(1.015)}
+  .produto p.lead{color:var(--verde-texto);font-size:1.05rem;max-width:36rem}
+  .areas{margin:26px 0;border-top:1px solid rgba(255,255,255,.16)}
+  .area{display:flex;gap:16px;align-items:baseline;padding:15px 2px;border-bottom:1px solid rgba(255,255,255,.16)}
+  .area .num{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--verde-claro);font-size:.85rem;min-width:26px}
+  .area h3{font-size:1.05rem;font-weight:800;color:#fff}
+  .area p{color:#B9D2C2;font-size:.94rem;line-height:1.55}
+  .preco-linha{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin:30px 0 6px}
+  .preco{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(2.55rem,13vw,3rem);font-weight:800;letter-spacing:-.03em;color:#fff;line-height:1}
+  .preco-detalhe{color:var(--verde-texto);font-weight:600;line-height:1.45}
+  .garantia{display:inline-flex;align-items:center;gap:8px;max-width:100%;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.85rem;color:var(--verde);background:var(--verde-claro);border-radius:999px;padding:7px 14px;margin:10px 0 24px}
+  .btn-verde{background:var(--verde-claro);color:var(--verde);width:100%}
+  .btn-verde:hover{background:#a5dd72;transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.28)}
+  .nota{font-size:.86rem;color:#9FBFA9;margin-top:16px;line-height:1.6}
+
+  .area>div,.passo>div,.item>div,.link-linha>div{min-width:0;overflow-wrap:break-word}
+  .link-linha .seta{flex:none}
+
+  /* ---------- MAPA ---------- */
+  .mapa{background:var(--preto);color:#fff}
+  .selo{display:inline-block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.22em;color:var(--preto);background:var(--pink);border-radius:999px;padding:7px 16px}
+  .mapa .sec-titulo{color:#fff}
+  .mapa p.lead{color:#CFC9C2;max-width:36rem}
+  .passos{margin-top:38px}
+  .passo{display:flex;align-items:center;gap:20px;padding:20px 2px;border-top:1px solid rgba(255,255,255,.14)}
+  .passo:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+  .passo .letra{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(2.1rem,10vw,2.6rem);font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--pink);min-width:clamp(40px,12vw,52px);text-align:center;transition:color .8s ease}
+  .passo h3{font-size:1.2rem;font-weight:800}
+  .passo p{color:#A79F95;font-size:.95rem;line-height:1.55}
+  .mapa .acompanha{margin-top:30px;color:#CFC9C2}
+  .mapa .acompanha a{color:var(--pink-claro);font-weight:700;padding-bottom:2px;background:linear-gradient(var(--pink),var(--pink)) left bottom/0% 1.5px no-repeat;transition:background-size .35s ease}
+  .mapa .acompanha a:hover{background-size:100% 1.5px}
+
+  /* ---------- SOBRE ---------- */
+  .sobre{background:var(--branco)}
+  .sobre .eyebrow{color:var(--pink)}
+  .fotos{position:relative;margin:34px 0 82px}
+  .fotos .principal{width:86%;border-radius:var(--raio);aspect-ratio:4/5;object-fit:cover}
+  .fotos .segunda{position:absolute;right:0;bottom:-44px;width:46%;border-radius:18px;border:6px solid var(--branco);transform:rotate(3deg);box-shadow:0 22px 44px rgba(17,17,17,.22);aspect-ratio:4/5;object-fit:cover}
+  .sobre p{margin-bottom:18px;font-size:1.02rem;color:#3B362F}
+  .sobre p strong{color:var(--preto)}
+  .sobre .destaque{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.25rem;font-weight:700;line-height:1.45;color:var(--preto);border-left:4px solid var(--pink);padding-left:20px;margin:30px 0}
+
+  /* ---------- COMPARTILHO ---------- */
+  .compartilho{background:var(--off)}
+  .compartilho .eyebrow{color:var(--pink)}
+  .lista{margin-top:30px}
+  .item{display:flex;gap:18px;padding:22px 2px;border-top:1px solid #E3DCD2}
+  .item:last-child{border-bottom:1px solid #E3DCD2}
+  .item .num{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:var(--pink);font-size:.9rem;padding-top:4px;min-width:30px}
+  .item h3{font-size:1.15rem;font-weight:800;color:var(--preto)}
+  .item p{color:var(--texto-suave);font-size:.96rem;line-height:1.6}
+  .compartilho .fecho{margin-top:30px;font-size:1.02rem;color:#3B362F;max-width:36rem}
+
+  /* ---------- LINKS / RODAPÉ ---------- */
+  .links{background:var(--preto);color:#fff;padding-bottom:54px}
+  .links .eyebrow{color:var(--pink-claro)}
+  .links .sec-titulo{color:#fff}
+  .link-linha{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:78px;padding:22px 4px;border-top:1px solid rgba(255,255,255,.15);color:#fff;transition:padding-left .3s ease,background .3s ease}
+  .link-linha:hover{padding-left:12px;background:rgba(255,255,255,.03)}
+  .link-linha:last-of-type{border-bottom:1px solid rgba(255,255,255,.15)}
+  .link-linha h3{font-size:1.2rem;font-weight:800}
+  .link-linha p{color:#A79F95;font-size:.92rem;line-height:1.5}
+  .link-linha .seta{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.5rem;font-weight:800;color:var(--pink);transition:transform .15s ease}
+  .link-linha:hover .seta{transform:translate(4px,-4px)}
+  footer{background:var(--preto);color:#8B847B;text-align:center;padding:8px 24px 46px;font-size:.9rem}
+  footer .assinatura{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:700;color:#fff;margin-bottom:8px}
+
+  @media(min-width:640px){
+    .botoes{flex-direction:row}
+    .botoes .btn{flex:1}
+    .btn-verde{width:auto;padding-left:44px;padding-right:44px}
+  }
+  @media(min-width:960px){
+    .wrap{max-width:760px}
+    section{padding:96px 0}
+    .hero .wrap{max-width:1120px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+    .hero-foto{order:2;margin:0}
+    .hero-foto img{aspect-ratio:4/4.6;border-radius:0 0 28px 28px}
+    .hero-foto::after{background:linear-gradient(to top,rgba(17,17,17,.35),transparent 45%);border-radius:0 0 28px 28px}
+    .hero-texto{order:1;margin-top:0;padding:88px 0}
+    .fotos .principal{width:72%}
+    .fotos .segunda{width:40%}
+  }
+
+  /* ---------- MOVIMENTO ---------- */
+  .js [data-reveal]{opacity:0;transform:translateY(20px);transition:opacity .75s ease,transform .75s cubic-bezier(.22,.61,.36,1);transition-delay:var(--d,0s)}
+  .js [data-reveal].in{opacity:1;transform:none}
+  .js .produto-capa[data-reveal]{transform:rotate(-2deg) translateY(20px)}
+  .js .produto-capa[data-reveal].in{transform:rotate(-2deg)}
+  .js .produto-capa[data-reveal].in:hover{transform:rotate(-.5deg) scale(1.015)}
+  .js .fotos[data-reveal]{transform:translateY(24px)}
+  .js .fotos[data-reveal].in{transform:none}
+  .fotos .segunda{transition:transform .5s ease}
+  .fotos:hover .segunda{transform:rotate(1.5deg)}
+  .hero-foto img{animation:heroZoom 2.4s cubic-bezier(.22,.61,.36,1) both}
+  @keyframes heroZoom{from{transform:scale(1.16) translateY(var(--py,0px))}to{transform:scale(1.09) translateY(var(--py,0px))}}
+  .selo{animation:pulsoSelo 2.8s ease-in-out infinite}
+  @keyframes pulsoSelo{0%,100%{box-shadow:0 0 0 0 rgba(236,38,143,.45)}50%{box-shadow:0 0 0 9px rgba(236,38,143,0)}}
+  .passo.in .letra{color:var(--pink)}
+  .js .link-linha[data-reveal]{transition:opacity .75s ease,transform .75s cubic-bezier(.22,.61,.36,1),padding-left .3s ease,background .3s ease;transition-delay:var(--d,0s),var(--d,0s),0s,0s}
+  .passos .passo:nth-child(2) .letra{transition-delay:.18s}
+  .passos .passo:nth-child(3) .letra{transition-delay:.36s}
+  .passos .passo:nth-child(4) .letra{transition-delay:.54s}
+
+  /* celular pequeno */
+  @media(max-width:400px){
+    .hero-texto{margin-top:-52px;padding-bottom:52px}
+    .chip{font-size:.76rem;padding:6px 12px}
+    .btn{font-size:.96rem;padding:14px 18px}
+    .area{gap:12px}
+    .area .num{min-width:22px}
+    .passo{gap:14px;padding:18px 2px}
+    .item{gap:14px}
+    .fotos{margin-bottom:74px}
+    .fotos .principal{width:88%}
+    .fotos .segunda{width:48%;bottom:-38px;border-width:5px}
+    .sobre .destaque{font-size:1.12rem;padding-left:16px}
+    .link-linha h3{font-size:1.08rem}
+  }
+  /* tablet: foto do hero menos alta, botões lado a lado */
+  @media(min-width:640px) and (max-width:959px){
+    .hero-foto img{aspect-ratio:4/3;object-position:center 20%}
+    .hero-texto{margin-top:-56px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .js [data-reveal]{opacity:1;transform:none}
+    .hero-foto img{transform:none}
+    .passo .letra{color:var(--pink)}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-foto">
+      <img src="/laisabarth/laisa-perfil.jpg" alt="Laisa Barth, de regata pink, fundo preto com luz pink" width="1000" height="1000">
+    </div>
+    <div class="hero-texto">
+      <p class="eyebrow" data-reveal>Tecnologia e automação</p>
+      <h1 data-reveal>Oi, eu sou<br>a <em>Laisa!</em> 💗</h1>
+      <p class="sub" data-reveal>Tecnologia, automação e vida real.</p>
+      <p class="desc" data-reveal>Desenvolvo sistemas, automatizo processos e adoro descobrir maneiras mais inteligentes de resolver problemas do dia a dia. Por aqui, compartilho o que aprendo, o que construo e como uso a tecnologia na prática.</p>
+      <div class="chips" data-reveal>
+        <span class="chip"><b>Mãe de 2</b></span>
+        <span class="chip">TI na reta final</span>
+        <span class="chip">Concurseira</span>
+        <span class="chip">Boxe</span>
+      </div>
+      <div class="botoes" data-reveal>
+        <a class="btn btn-pink" href="#produtos">Ver meus produtos</a>
+        <a class="btn btn-linha" href="https://www.instagram.com/laisabarth/" target="_blank" rel="noopener">@laisabarth no Instagram</a>
+      </div>
+      <p class="frase">Mostrando como tudo cabe (ou não) num dia só.</p>
+    </div>
+  </div>
+</header>
+
+<!-- PRODUTO EM DESTAQUE -->
+<section class="produto" id="produtos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Produto em destaque</p>
+    <h2 class="sec-titulo" data-reveal>Funcionário Digital<br><em>15 Skills de IA</em> pro Pequeno Empresário</h2>
+    <img class="produto-capa" data-reveal src="/laisabarth/capa-funcionario-digital.jpg" alt="Capa do Funcionário Digital — 15 Skills de IA pro Pequeno Empresário" width="900" height="900" loading="lazy">
+    <p class="lead" data-reveal>15 ajudantes prontos dentro do teu Claude pra cuidar da parte chata do negócio. Tu instala uma vez, pede em português numa conversa nova e a skill certa entra em ação — sem decorar prompt, sem saber programar.</p>
+
+    <div class="areas">
+      <div class="area" data-reveal><span class="num">01</span><div><h3>Equipe</h3><p>Escala, contratação, manual do funcionário e conversas difíceis.</p></div></div>
+      <div class="area" data-reveal><span class="num">02</span><div><h3>Vendas e WhatsApp</h3><p>Raio-X do WhatsApp, atendimento pronto, proposta profissional, cobrança gentil e pós-venda.</p></div></div>
+      <div class="area" data-reveal><span class="num">03</span><div><h3>Marketing</h3><p>Calendário de Instagram, datas comerciais e anúncio no Meta.</p></div></div>
+      <div class="area" data-reveal><span class="num">04</span><div><h3>Financeiro</h3><p>Precificação, raio-X do caixa e plano do mês.</p></div></div>
+    </div>
+
+    <div class="preco-linha" data-reveal>
+      <span class="preco">R$ 47</span>
+      <span class="preco-detalhe">em até 3x sem juros no cartão<br>ou no Pix</span>
+    </div>
+    <span class="garantia">✓ 7 dias de garantia pela Hotmart</span>
+    <div>
+      <a class="btn btn-verde" href="https://go.hotmart.com/D108917683B" target="_blank" rel="noopener">Quero o Funcionário Digital</a>
+    </div>
+    <p class="nota">Tu recebe as 15 skills prontas pra instalar + guia de instalação em PDF. Precisa ter conta no Claude num plano que permita instalar skills — a assinatura do Claude não está inclusa.</p>
+  </div>
+</section>
+
+<!-- MÉTODO MAPA -->
+<section class="mapa">
+  <div class="wrap">
+    <span class="selo" data-reveal>EM BREVE</span>
+    <h2 class="sec-titulo" data-reveal>Meu Negócio<br>no Automático <span style="color:var(--pink)">PRO</span></h2>
+    <p class="lead" data-reveal>Uma plataforma pra implementar automações no teu negócio pelo Método MAPA — pra reduzir trabalho manual desnecessário e recuperar tempo, sem precisar programar.</p>
+    <div class="passos">
+      <div class="passo" data-reveal><span class="letra">M</span><div><h3>Mapear</h3><p>Enxergar onde o tempo do negócio tá indo.</p></div></div>
+      <div class="passo" data-reveal><span class="letra">A</span><div><h3>Avaliar</h3><p>Entender o que vale a pena automatizar primeiro.</p></div></div>
+      <div class="passo" data-reveal><span class="letra">P</span><div><h3>Priorizar</h3><p>Escolher por onde começar, sem tentar tudo de uma vez.</p></div></div>
+      <div class="passo" data-reveal><span class="letra">A</span><div><h3>Automatizar</h3><p>Colocar a tecnologia pra trabalhar por ti.</p></div></div>
+    </div>
+    <p class="acompanha" data-reveal>Ainda tá em construção. Me acompanha no <a href="https://www.instagram.com/laisabarth/" target="_blank" rel="noopener">Instagram</a> pra saber quando abrir.</p>
+  </div>
+</section>
+
+<!-- SOBRE MIM -->
+<section class="sobre">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Sobre mim</p>
+    <h2 class="sec-titulo" data-reveal>Desenvolvedora,<br>mãe de dois e <em>curiosa</em> por natureza</h2>
+    <div class="fotos" data-reveal>
+      <img class="principal" src="/laisabarth/laisa-escritorio-oculos.jpg" alt="Laisa no escritório, de óculos, em frente ao teclado" width="960" height="1200" loading="lazy">
+      <img class="segunda" src="/laisabarth/laisa-escritorio-fone.jpg" alt="Laisa no escritório, de fone, sorrindo" width="960" height="1200" loading="lazy">
+    </div>
+    <p data-reveal>Sou empreendedora, desenvolvedora de sistemas, mãe de dois e estou na reta final da faculdade de <strong>Sistemas de Informação</strong>. Também estudo para concurso e pratico boxe — então, por aqui, a rotina tem de tudo um pouco. 😂</p>
+    <p data-reveal>Meu cérebro de desenvolvedora tem uma mania: sempre que encontro uma tarefa repetitiva ou um processo complicado, começo a pensar se existe uma maneira mais simples de fazer aquilo.</p>
+    <p data-reveal>Foi assim que desenvolvi um sistema para automatizar processos da minha própria agência de marketing. Hoje, também trabalho com sistemas de gestão, soluções sob medida e a implementação de um sistema em outro negócio, na <strong>DoisB Sistemas</strong>. Gosto de explorar inteligência artificial, criar ferramentas e mostrar como essas tecnologias podem facilitar a vida de verdade.</p>
+    <p class="destaque" data-reveal>Acredito que tecnologia boa é aquela que resolve. Não precisa ser complicada, nem exigir que todo mundo aprenda a programar.</p>
+  </div>
+</section>
+
+<!-- O QUE COMPARTILHO -->
+<section class="compartilho">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>No meu perfil</p>
+    <h2 class="sec-titulo" data-reveal>O que eu <em>compartilho</em></h2>
+    <div class="lista">
+      <div class="item" data-reveal><span class="num">01</span><div><h3>IA na prática</h3><p>Claude, ChatGPT, prompts, agentes, assistentes e ferramentas úteis.</p></div></div>
+      <div class="item" data-reveal><span class="num">02</span><div><h3>Tutoriais e dicas</h3><p>Conteúdos diretos, aplicáveis e que vale a pena salvar.</p></div></div>
+      <div class="item" data-reveal><span class="num">03</span><div><h3>Sistemas e automações</h3><p>Demonstrações, bastidores, processos e soluções que desenvolvo.</p></div></div>
+      <div class="item" data-reveal><span class="num">04</span><div><h3>Estudos</h3><p>Minha jornada como concurseira e o uso da tecnologia no aprendizado.</p></div></div>
+      <div class="item" data-reveal><span class="num">05</span><div><h3>Vida real</h3><p>Trabalho, maternidade, boxe, humor de TI e os imprevistos de uma rotina cheia.</p></div></div>
+    </div>
+    <p class="fecho" data-reveal>Meu objetivo é ajudar pessoas, especialmente profissionais liberais e pequenos empresários, a entender o que a tecnologia pode fazer por elas, sem complicar o que já é complicado.</p>
+  </div>
+</section>
+
+<!-- LINKS -->
+<section class="links">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Links</p>
+    <h2 class="sec-titulo" data-reveal>Bora conversar?</h2>
+    <a class="link-linha" data-reveal href="https://www.doisbsistemas.com.br/" target="_blank" rel="noopener">
+      <div><h3>Conheça a DoisB Sistemas</h3><p>Sistemas de gestão e soluções sob medida.</p></div>
+      <span class="seta">↗</span>
+    </a>
+    <a class="link-linha" data-reveal href="https://www.instagram.com/laisabarth/" target="_blank" rel="noopener">
+      <div><h3>Me acompanhe no Instagram</h3><p>Dicas, projetos, inteligência artificial e vida real.</p></div>
+      <span class="seta">↗</span>
+    </a>
+    <a class="link-linha" data-reveal href="https://wa.me/5551998518895" target="_blank" rel="noopener">
+      <div><h3>Chama no WhatsApp</h3><p>Pra falar comigo direto.</p></div>
+      <span class="seta">↗</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p class="assinatura">Tecnologia boa é aquela que resolve. 💗</p>
+  <p>Laisa Barth · @laisabarth</p>
+</footer>
+
+
+<script>
+(function(){
+  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('[data-reveal]');
+  if (reduz || !('IntersectionObserver' in window)) {
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    // atraso escalonado entre irmãos (áreas, passos, itens, links)
+    var grupos = new Map();
+    els.forEach(function(el){
+      var pai = el.parentElement;
+      if (!grupos.has(pai)) grupos.set(pai, []);
+      grupos.get(pai).push(el);
+    });
+    grupos.forEach(function(g){
+      if (g.length > 1) g.forEach(function(el, i){
+        el.style.setProperty('--d', Math.min(i * 0.09, 0.45) + 's');
+      });
+    });
+    var io = new IntersectionObserver(function(entradas){
+      entradas.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  }
+  // parallax bem leve na foto do hero (só enquanto ela está na tela)
+  var foto = document.querySelector('.hero-foto img');
+  if (foto && !reduz) {
+    var ticking = false;
+    var atualizar = function(){
+      ticking = false;
+      var y = window.scrollY || 0;
+      if (y < window.innerHeight) foto.style.setProperty('--py', Math.min(y * 0.04, 14) + 'px');
+    };
+    window.addEventListener('scroll', function(){
+      if (!ticking) { ticking = true; requestAnimationFrame(atualizar); }
+    }, { passive: true });
+    atualizar();
+  }
+})();
+</script>
+</body>
+</html>
