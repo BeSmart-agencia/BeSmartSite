@@ -21,10 +21,20 @@ export async function proxy(request: NextRequest) {
     return NextResponse.rewrite(new URL("/laisabarth/index.html", request.url));
   }
 
+  // Página de vendas das Skills (Funcionário Digital).
+  //  - caminho:    besmartpubli.com.br/laisabarth/skills
+  //  - subdomínio: laisabarth.besmartpubli.com.br/skills
+  if (pathname === "/laisabarth/skills" || pathname === "/laisabarth/skills/") {
+    return NextResponse.rewrite(new URL("/laisabarth/skills.html", request.url));
+  }
+
   // Acesso por subdomínio: a raiz do host serve a mesma landing.
   if (host === LAISA_HOST) {
     if (pathname === "/") {
       return NextResponse.rewrite(new URL("/laisabarth/index.html", request.url));
+    }
+    if (pathname === "/skills" || pathname === "/skills/") {
+      return NextResponse.rewrite(new URL("/laisabarth/skills.html", request.url));
     }
     return NextResponse.next();
   }
