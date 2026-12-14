@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Funcionário Digital — 15 Skills de IA pro Pequeno Empresário | Laisa Barth</title>
-<meta name="description" content="15 skills de IA prontas pra instalar no seu Claude e cuidar da parte chata do negócio: equipe, vendas, WhatsApp, marketing e financeiro. Você pede em português, a IA faz. R$ 47.">
-<meta property="og:title" content="Funcionário Digital — 15 Skills de IA pro Pequeno Empresário">
-<meta property="og:description" content="Um funcionário que não falta, não reclama e trabalha 24h. 15 skills prontas pra instalar no seu Claude. R$ 47.">
+<title>Funcionário Digital. 15 skills de IA pro Claude | Laisa Barth</title>
+<meta name="description" content="15 skills de IA prontas pra instalar no seu Claude. Você pede em português e recebe pronto: escala, proposta, precificação, calendário de posts e mais. R$ 47.">
+<meta property="og:title" content="Funcionário Digital. 15 skills de IA pro Claude">
+<meta property="og:description" content="15 skills prontas pra instalar no seu Claude. Você pede em português e recebe pronto. R$ 47.">
 <meta property="og:type" content="product">
 <meta property="og:image" content="/laisabarth/capa-funcionario-digital.jpg">
 <meta name="theme-color" content="#09090F">
@@ -14,7 +14,7 @@
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700;1,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#09090F; --bg-soft:#0E0B17;
@@ -30,7 +30,7 @@
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   html,body{overflow-x:clip}
   body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
-  h1,h2,h3,.display{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.1;letter-spacing:-.025em}
+  h1,h2,h3,.display{font-family:'Manrope',sans-serif;font-weight:800;line-height:1.1;letter-spacing:-.025em}
   img{display:block;max-width:100%;height:auto}
   a{text-decoration:none;-webkit-tap-highlight-color:transparent}
   a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:8px}
@@ -48,7 +48,7 @@
 
   .wrap{width:100%;max-width:680px;margin:0 auto;padding:0 var(--gutter);position:relative}
   section{padding:clamp(56px,12vw,96px) 0;position:relative}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'Plus Jakarta Sans',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--pink)}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'Manrope',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--pink)}
   .eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--grad)}
   .sec-titulo{font-size:clamp(1.9rem,8vw,2.9rem);font-weight:800;margin:16px 0 18px;overflow-wrap:break-word}
   .grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -56,7 +56,7 @@
   .glass{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 
   /* botão */
-  .btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;text-align:center;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:1.05rem;line-height:1.3;border-radius:999px;padding:16px 26px;transition:transform .25s ease,box-shadow .3s ease,border-color .25s ease,background .25s ease;overflow:hidden;width:100%}
+  .btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;text-align:center;font-family:'Manrope',sans-serif;font-weight:800;font-size:1.05rem;line-height:1.3;border-radius:999px;padding:16px 26px;transition:transform .25s ease,box-shadow .3s ease,border-color .25s ease,background .25s ease;overflow:hidden;width:100%}
   .btn:active{transform:scale(.98)}
   .btn-grad{color:#fff;background:var(--grad);background-size:160% 160%;box-shadow:0 12px 34px rgba(236,38,143,.34)}
   .btn-grad:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(168,85,247,.45);animation:gradShift 3s ease infinite}
@@ -64,18 +64,29 @@
   .btn-ghost{color:#fff;border:1.5px solid var(--line);background:var(--glass)}
   .btn-ghost:hover{border-color:rgba(255,255,255,.6);transform:translateY(-3px);background:var(--glass-strong)}
 
+  /* aviso do Claude (legível, não letra miúda) */
+  .aviso{display:flex;gap:12px;align-items:flex-start;margin-top:16px;padding:16px 18px;border-radius:16px;background:rgba(168,85,247,.08);border:1px solid rgba(168,85,247,.28)}
+  .aviso .ico{flex:none;font-size:1.15rem;line-height:1.4}
+  .aviso p{color:var(--ink-soft);font-size:.98rem;line-height:1.5}
+  .aviso b{color:#fff}
+
+  /* link discreto Instagram */
+  .ig-link{display:inline-flex;align-items:center;gap:8px;font-family:'Manrope',sans-serif;font-weight:700;font-size:.95rem;color:var(--ink-soft);border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .25s,border-color .25s}
+  .ig-link:hover{color:#fff;border-color:rgba(255,95,168,.6)}
+  .ig-link .ig{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+
   /* ---------- HERO ---------- */
   .hero{overflow:hidden;padding-top:clamp(44px,10vw,72px)}
-  .selo{display:inline-block;font-family:'Plus Jakarta Sans',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.2em;color:#fff;background:var(--grad);border-radius:999px;padding:8px 17px;animation:pulsoSelo 2.8s ease-in-out infinite}
+  .selo{display:inline-block;font-family:'Manrope',sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.2em;color:#fff;background:var(--grad);border-radius:999px;padding:8px 17px;animation:pulsoSelo 2.8s ease-in-out infinite}
   @keyframes pulsoSelo{0%,100%{box-shadow:0 0 0 0 rgba(236,38,143,.5)}50%{box-shadow:0 0 0 10px rgba(236,38,143,0)}}
-  .hero h1{font-size:clamp(2.3rem,9.5vw,3.9rem);font-weight:800;margin:20px 0 14px;letter-spacing:-.03em}
-  .hero .sub{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.12rem,4.5vw,1.45rem);font-weight:700;color:#fff;margin-bottom:14px}
+  .hero h1{font-size:clamp(2.1rem,8.6vw,3.6rem);font-weight:800;margin:20px 0 14px;letter-spacing:-.03em}
+  .hero .sub{font-family:'Manrope',sans-serif;font-size:clamp(1.12rem,4.5vw,1.45rem);font-weight:700;color:#fff;margin-bottom:14px}
   .hero .desc{color:var(--ink-soft);margin:0 0 26px;font-size:1.06rem}
   .hero-capa{width:min(300px,78%);margin:36px auto 6px;border-radius:18px;transform:rotate(-2deg);box-shadow:0 30px 70px rgba(124,58,237,.45),0 0 0 1px rgba(255,255,255,.08);transition:transform .5s ease}
   .hero-capa:hover{transform:rotate(-.5deg) scale(1.02)}
-  .stats{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
   .stat{flex:1;min-width:120px;padding:16px 14px;border-radius:16px;background:var(--glass);border:1px solid var(--line);text-align:center}
-  .stat b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:1.5rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat b{display:block;font-family:'Manrope',sans-serif;font-size:1.5rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
   .stat span{font-size:.82rem;color:var(--muted)}
 
   /* ---------- DOR ---------- */
@@ -84,7 +95,7 @@
   .dor-item{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;background:rgba(236,38,143,.06);border:1px solid rgba(236,38,143,.16)}
   .dor-item .x{flex:none;font-weight:800;color:var(--pink)}
   .dor-item p{color:var(--ink-soft);font-size:.98rem}
-  .vira{margin-top:26px;font-family:'Plus Jakarta Sans',sans-serif;font-size:1.22rem;font-weight:700;line-height:1.45;color:#fff}
+  .vira{margin-top:26px;font-family:'Manrope',sans-serif;font-size:1.22rem;font-weight:700;line-height:1.45;color:#fff}
   .vira em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
   /* ---------- SKILLS ---------- */
@@ -97,8 +108,8 @@
   .skill-grid{display:grid;grid-template-columns:1fr;gap:12px}
   .skill{position:relative;display:flex;gap:14px;align-items:flex-start;padding:18px;border-radius:16px;background:var(--glass);border:1px solid var(--line);transition:transform .3s ease,border-color .3s ease,background .3s ease}
   .skill:hover{transform:translateY(-3px);border-color:rgba(255,95,168,.45);background:var(--glass-strong)}
-  .skill .num{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:.95rem;min-width:30px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .skill h4{font-size:1.04rem;font-weight:800;color:#fff;margin-bottom:4px}
+  .skill .num{font-family:'Manrope',sans-serif;font-weight:800;font-size:.95rem;min-width:30px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .skill h4{font-family:'Manrope',sans-serif;font-size:1.04rem;font-weight:800;color:#fff;margin-bottom:4px}
   .skill p{color:var(--muted);font-size:.92rem;line-height:1.52}
   .skill>div{min-width:0;overflow-wrap:break-word}
 
@@ -106,10 +117,22 @@
   .passos{margin-top:34px;display:grid;gap:12px}
   .passo{display:flex;align-items:center;gap:18px;padding:18px 20px;border-radius:16px;background:var(--glass);border:1px solid var(--line);transition:transform .3s,border-color .3s}
   .passo:hover{transform:translateX(4px);border-color:rgba(168,85,247,.45)}
-  .passo .letra{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(2rem,9vw,2.6rem);font-weight:800;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;min-width:clamp(40px,12vw,54px);text-align:center}
+  .passo .letra{font-family:'Manrope',sans-serif;font-size:clamp(2rem,9vw,2.6rem);font-weight:800;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;min-width:clamp(40px,12vw,54px);text-align:center}
   .passo h3{font-size:1.12rem;font-weight:800;color:#fff}
   .passo p{color:var(--muted);font-size:.94rem;line-height:1.5}
   .passo>div{min-width:0}
+
+  /* ---------- VEJA FUNCIONANDO ---------- */
+  .prova-grid{margin-top:32px;display:grid;grid-template-columns:1fr;gap:16px}
+  .prova-card{border-radius:18px;background:var(--glass);border:1px solid var(--line);overflow:hidden;transition:transform .3s,border-color .3s}
+  .prova-card:hover{transform:translateY(-3px);border-color:rgba(255,95,168,.4)}
+  .prova-media{position:relative;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:18px;border-bottom:1px dashed rgba(168,85,247,.4);background:linear-gradient(160deg,rgba(236,38,143,.08),rgba(124,58,237,.06))}
+  .prova-media span{font-family:'Manrope',sans-serif;font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--violet)}
+  .prova-media small{display:block;margin-top:8px;color:var(--faint);font-size:.78rem;letter-spacing:0;text-transform:none;font-weight:500}
+  .prova-media img,.prova-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .prova-cap{padding:16px 18px;color:var(--ink-soft);font-size:.94rem;font-weight:600;line-height:1.45}
+  .prova-cap b{color:#fff;font-weight:800}
+  .prova-nota{margin-top:18px;font-size:.88rem;color:var(--faint);font-style:italic}
 
   /* ---------- PRA QUEM ---------- */
   .pq-grid{margin-top:28px;display:grid;gap:12px}
@@ -126,17 +149,18 @@
   .inclui{display:grid;gap:10px;text-align:left;max-width:30rem;margin:22px auto 26px}
   .inclui div{display:flex;gap:10px;align-items:flex-start;color:var(--ink-soft);font-size:.98rem}
   .inclui .ck{flex:none;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .de{color:var(--muted);text-decoration:line-through;font-size:1.05rem}
-  .preco{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(3.2rem,16vw,4.2rem);font-weight:800;letter-spacing:-.03em;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0 4px}
+  .preco{font-family:'Manrope',sans-serif;font-size:clamp(3.2rem,16vw,4.2rem);font-weight:800;letter-spacing:-.03em;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0 4px}
   .preco-detalhe{color:var(--ink-soft);font-weight:600;line-height:1.45;margin-bottom:22px}
-  .garantia{display:inline-flex;align-items:center;gap:8px;max-width:100%;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.85rem;color:#fff;border:1px solid rgba(255,95,168,.4);background:rgba(236,38,143,.12);border-radius:999px;padding:8px 15px;margin:20px auto 0}
+  .garantia{display:inline-flex;align-items:center;gap:8px;max-width:100%;font-family:'Manrope',sans-serif;font-weight:700;font-size:.85rem;color:#fff;border:1px solid rgba(255,95,168,.4);background:rgba(236,38,143,.12);border-radius:999px;padding:8px 15px;margin:20px auto 0}
+  .oferta-card .aviso{text-align:left;max-width:34rem;margin-left:auto;margin-right:auto;margin-top:22px}
   .nota{font-size:.84rem;color:var(--muted);margin-top:18px;line-height:1.6;max-width:32rem;margin-left:auto;margin-right:auto}
+  .oferta-ig{margin-top:22px}
 
   /* ---------- FAQ ---------- */
   .faq{margin-top:30px;display:grid;gap:12px}
   details{border-radius:16px;background:var(--glass);border:1px solid var(--line);overflow:hidden;transition:border-color .3s}
   details[open]{border-color:rgba(168,85,247,.4)}
-  summary{list-style:none;cursor:pointer;padding:20px 22px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1.02rem;color:#fff;display:flex;justify-content:space-between;gap:14px;align-items:center}
+  summary{list-style:none;cursor:pointer;padding:20px 22px;font-family:'Manrope',sans-serif;font-weight:700;font-size:1.02rem;color:#fff;display:flex;justify-content:space-between;gap:14px;align-items:center}
   summary::-webkit-details-marker{display:none}
   summary .mais{flex:none;font-size:1.4rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;transition:transform .3s}
   details[open] summary .mais{transform:rotate(45deg)}
@@ -149,24 +173,27 @@
   .final .btn{max-width:420px;margin:0 auto}
   .final .frase{margin-top:22px;font-size:.95rem;color:var(--faint);font-style:italic}
 
-  footer{text-align:center;padding:10px 24px 60px}
-  footer .assinatura{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.15rem;font-weight:800;margin-bottom:8px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  footer{text-align:center;padding:10px 24px 72px}
+  footer .assinatura{font-family:'Manrope',sans-serif;font-size:1.15rem;font-weight:800;margin-bottom:12px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  footer .footer-ig{margin-bottom:18px}
   footer p:last-child{color:var(--faint);font-size:.9rem}
-  footer a{color:var(--muted);border-bottom:1px solid var(--line)}
+  footer p:last-child a{color:var(--muted);border-bottom:1px solid var(--line)}
 
   /* ---------- BARRA FIXA ---------- */
-  .barra{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:12px var(--gutter);background:rgba(9,9,15,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(120%);transition:transform .4s cubic-bezier(.22,.61,.36,1)}
+  .barra{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:12px var(--gutter);background:rgba(9,9,15,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(120%);transition:transform .4s cubic-bezier(.22,.61,.36,1)}
   .barra.show{transform:none}
   .barra-in{max-width:680px;margin:0 auto;display:flex;align-items:center;gap:14px}
   .barra .info{flex:1;min-width:0}
-  .barra .info b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;color:#fff;font-size:1rem}
+  .barra .info b{display:block;font-family:'Manrope',sans-serif;font-weight:800;color:#fff;font-size:1rem}
   .barra .info span{font-size:.8rem;color:var(--muted)}
   .barra .btn{width:auto;min-height:48px;padding:12px 22px;font-size:.98rem;white-space:nowrap}
-  body{padding-bottom:0}
 
   @media(min-width:560px){
     .skill-grid{grid-template-columns:1fr 1fr}
     .pq-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(min-width:760px){
+    .prova-grid{grid-template-columns:1fr 1fr 1fr}
   }
   @media(min-width:960px){
     .wrap{max-width:860px}
@@ -203,17 +230,21 @@
   <div class="wrap">
     <div class="hero-texto">
       <span class="selo" data-reveal>PRODUTO DIGITAL</span>
-      <h1 data-reveal>Seu <span class="grad-text">Funcionário Digital</span> que trabalha 24h por R$ 47</h1>
-      <p class="sub" data-reveal>15 Skills de IA prontas pro pequeno empresário.</p>
-      <p class="desc" data-reveal>Um ajudante que não falta, não reclama e não pede aumento. São 15 skills prontas dentro do seu Claude pra cuidar da parte chata do negócio — equipe, vendas, WhatsApp, marketing e financeiro. Você instala uma vez, pede em português e a skill certa resolve.</p>
-      <a class="btn btn-grad" href="https://go.hotmart.com/D108917683B" target="_blank" rel="noopener" data-cta>Quero meu Funcionário Digital →</a>
+      <h1 data-reveal>15 ajudantes de IA prontos pro teu negócio. <span class="grad-text">Por R$ 47.</span></h1>
+      <p class="sub" data-reveal>15 skills de IA prontas pro pequeno empresário.</p>
+      <p class="desc" data-reveal>Você instala as skills uma vez no seu Claude e, quando precisar, pede em português numa conversa. A skill certa monta a entrega pronta pra você: escala da equipe, proposta, precificação, calendário de posts e mais. Você revisa e usa. Nada roda sozinho, é você no comando.</p>
+      <a class="btn btn-grad" href="https://pay.hotmart.com/D108917683B" target="_blank" rel="noopener" data-cta>Quero meu Funcionário Digital</a>
+      <div class="aviso" data-reveal>
+        <span class="ico">💡</span>
+        <p>Funciona dentro do Claude. Você precisa de uma conta no Claude num plano que permita instalar skills. A assinatura do Claude é separada e não está inclusa nos R$ 47.</p>
+      </div>
       <div class="stats" data-reveal>
         <div class="stat"><b>15</b><span>skills prontas</span></div>
         <div class="stat"><b>R$ 47</b><span>pagamento único</span></div>
         <div class="stat"><b>7 dias</b><span>de garantia</span></div>
       </div>
     </div>
-    <img class="hero-capa" data-reveal src="/laisabarth/capa-funcionario-digital.jpg" alt="Funcionário Digital — 15 Skills de IA pro Pequeno Empresário" width="900" height="900">
+    <img class="hero-capa" data-reveal src="/laisabarth/capa-funcionario-digital.jpg" alt="Funcionário Digital, 15 skills de IA pro pequeno empresário" width="900" height="900">
   </div>
 </header>
 
@@ -229,7 +260,7 @@
       <div class="dor-item" data-reveal><span class="x">✕</span><p>Trava na hora de cobrar um cliente sem parecer grosseiro.</p></div>
       <div class="dor-item" data-reveal><span class="x">✕</span><p>Vive "sem tempo" pro Instagram e pra pensar no marketing.</p></div>
     </div>
-    <p class="vira" data-reveal>A IA já resolve tudo isso. O problema é que ninguém te mostrou <em>como pedir do jeito certo</em> — e é exatamente isso que o Funcionário Digital faz por você.</p>
+    <p class="vira" data-reveal>A IA já resolve boa parte disso. O que faltava era alguém te mostrar <em>como pedir do jeito certo</em>. É exatamente isso que as 15 skills fazem por você.</p>
   </div>
 </section>
 
@@ -238,7 +269,7 @@
   <div class="wrap">
     <p class="eyebrow" data-reveal>O que vem dentro</p>
     <h2 class="sec-titulo" data-reveal>As <em>15 skills</em>, uma por uma</h2>
-    <p class="desc" data-reveal style="color:var(--ink-soft);font-size:1.04rem">Cada skill é um especialista pronto. Você não precisa saber prompt, nem programar: chama em português, responde algumas perguntas e recebe a entrega pronta.</p>
+    <p class="desc" data-reveal style="color:var(--ink-soft);font-size:1.04rem">Cada skill é um especialista pronto. Você não precisa saber prompt, nem programar. Chama em português, responde algumas perguntas e recebe a entrega pronta pra revisar e usar.</p>
 
     <!-- EQUIPE -->
     <div class="cat">
@@ -247,7 +278,7 @@
         <div><h3>Equipe</h3><span>Pra parar de apagar incêndio com gente</span></div>
       </div>
       <div class="skill-grid">
-        <div class="skill" data-reveal><span class="num">01</span><div><h4>Escala da equipe</h4><p>Monta a escala da semana equilibrando folgas, picos de movimento e a carga de cada um — em minutos.</p></div></div>
+        <div class="skill" data-reveal><span class="num">01</span><div><h4>Escala da equipe</h4><p>Monta a escala da semana equilibrando folgas, picos de movimento e a carga de cada um, em minutos.</p></div></div>
         <div class="skill" data-reveal><span class="num">02</span><div><h4>Contratação</h4><p>Cria a descrição da vaga, o anúncio e o roteiro de entrevista pra você contratar a pessoa certa sem dor de cabeça.</p></div></div>
         <div class="skill" data-reveal><span class="num">03</span><div><h4>Manual do funcionário</h4><p>Gera o manual do colaborador com regras, processos e o tom da sua empresa, prontinho pra entregar no primeiro dia.</p></div></div>
         <div class="skill" data-reveal><span class="num">04</span><div><h4>Conversas difíceis</h4><p>Te prepara pra dar feedback, advertência ou desligar alguém com firmeza e respeito, sem travar na hora.</p></div></div>
@@ -258,7 +289,7 @@
     <div class="cat">
       <div class="cat-head" data-reveal>
         <span class="cat-ico">💬</span>
-        <div><h3>Vendas & WhatsApp</h3><span>Pra vender mais sem viver colado no celular</span></div>
+        <div><h3>Vendas &amp; WhatsApp</h3><span>Pra vender mais sem viver colado no celular</span></div>
       </div>
       <div class="skill-grid">
         <div class="skill" data-reveal><span class="num">05</span><div><h4>Raio-X do WhatsApp</h4><p>Analisa suas conversas e mostra onde você está perdendo venda e o que dá pra responder melhor.</p></div></div>
@@ -303,10 +334,43 @@
     <p class="eyebrow" data-reveal>Mais fácil do que parece</p>
     <h2 class="sec-titulo" data-reveal>Como <em>funciona</em> na prática</h2>
     <div class="passos">
-      <div class="passo" data-reveal><span class="letra">1</span><div><h3>Instala uma vez</h3><p>Você recebe as 15 skills + um guia em PDF com o passo a passo. É só seguir e instalar no seu Claude.</p></div></div>
-      <div class="passo" data-reveal><span class="letra">2</span><div><h3>Pede em português</h3><p>Abre uma conversa nova e fala o que precisa, do seu jeito. Sem decorar prompt, sem termo técnico.</p></div></div>
-      <div class="passo" data-reveal><span class="letra">3</span><div><h3>A skill age</h3><p>A IA reconhece a tarefa, puxa a skill certa, te faz as perguntas certas e entrega pronto.</p></div></div>
+      <div class="passo" data-reveal><span class="letra">1</span><div><h3>Compra e acesso na hora</h3><p>Você compra pela Hotmart e o acesso é liberado na hora, assim que o pagamento é confirmado. Nada de esperar.</p></div></div>
+      <div class="passo" data-reveal><span class="letra">2</span><div><h3>Baixa as skills e o guia</h3><p>Você baixa as 15 skills e o guia de instalação em PDF, escrito em linguagem simples, passo a passo.</p></div></div>
+      <div class="passo" data-reveal><span class="letra">3</span><div><h3>Instala uma vez só</h3><p>Segue o guia e instala as skills no seu Claude. É uma vez só e não precisa programar nem entender de tecnologia.</p></div></div>
+      <div class="passo" data-reveal><span class="letra">4</span><div><h3>Pede em português</h3><p>Depois é só abrir uma conversa no Claude e pedir o que precisa, do seu jeito. A skill certa monta a entrega e você revisa e usa.</p></div></div>
     </div>
+    <div class="aviso" data-reveal style="margin-top:26px">
+      <span class="ico">💡</span>
+      <p>Funciona dentro do Claude. Você precisa de uma conta no Claude num plano que permita instalar skills. A assinatura do Claude é separada e não está inclusa nos R$ 47.</p>
+    </div>
+  </div>
+</section>
+
+<!-- VEJA FUNCIONANDO -->
+<section class="veja">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Veja funcionando</p>
+    <h2 class="sec-titulo" data-reveal>Uma skill <em>rodando</em> de verdade</h2>
+    <p class="desc" data-reveal style="color:var(--ink-soft);font-size:1.04rem">Sem mágica e sem enrolação. Você pede, a skill entrega. Olha alguns exemplos.</p>
+    <div class="prova-grid">
+      <!-- SUBSTITUIR: print 1 ou vídeo curto da skill Escala rodando no Claude.
+           Troque o bloco .prova-media abaixo por <img src="..."> ou <video src="..." muted autoplay loop playsinline></video> -->
+      <div class="prova-card" data-reveal>
+        <div class="prova-media"><span>Print / vídeo 1<small>substituir aqui</small></span></div>
+        <p class="prova-cap"><b>Pediu a escala da semana.</b> Recebeu pronta.</p>
+      </div>
+      <!-- SUBSTITUIR: print 2 ou vídeo curto da skill Precificação rodando no Claude. -->
+      <div class="prova-card" data-reveal>
+        <div class="prova-media"><span>Print / vídeo 2<small>substituir aqui</small></span></div>
+        <p class="prova-cap"><b>Pediu a precificação.</b> Recebeu o preço certo.</p>
+      </div>
+      <!-- SUBSTITUIR: print 3 ou vídeo curto da skill Calendário de Instagram rodando no Claude. -->
+      <div class="prova-card" data-reveal>
+        <div class="prova-media"><span>Print / vídeo 3<small>substituir aqui</small></span></div>
+        <p class="prova-cap"><b>Pediu um mês de posts.</b> Recebeu o calendário.</p>
+      </div>
+    </div>
+    <p class="prova-nota" data-reveal>Espaço reservado para seus prints ou um vídeo curto. É só trocar os blocos marcados no código.</p>
   </div>
 </section>
 
@@ -330,21 +394,24 @@
 <section class="oferta" id="comprar">
   <div class="wrap">
     <div class="oferta-card" data-reveal>
-      <p class="eyebrow" style="justify-content:center">Oferta de lançamento</p>
-      <h2>Contrate seu <span class="grad-text">funcionário</span> hoje</h2>
+      <h2>Leve seus <span class="grad-text">15 ajudantes</span> hoje</h2>
       <div class="inclui">
         <div><span class="ck">✓</span><span>As <b>15 skills</b> prontas pra instalar no seu Claude</span></div>
         <div><span class="ck">✓</span><span>Guia de instalação em <b>PDF</b>, passo a passo</span></div>
         <div><span class="ck">✓</span><span>Funciona em <b>português</b>, sem saber programar</span></div>
-        <div><span class="ck">✓</span><span><b>Pagamento único</b> — sem mensalidade escondida</span></div>
+        <div><span class="ck">✓</span><span><b>Pagamento único</b>, sem mensalidade escondida</span></div>
         <div><span class="ck">✓</span><span>Acesso imediato pela <b>Hotmart</b> após a compra</span></div>
       </div>
-      <p class="de">De R$ 97</p>
       <div class="preco">R$ 47</div>
-      <p class="preco-detalhe">em até 3x sem juros no cartão<br>ou à vista no Pix</p>
-      <a class="btn btn-grad" href="https://go.hotmart.com/D108917683B" target="_blank" rel="noopener" data-cta>Garantir por R$ 47 →</a>
+      <p class="preco-detalhe">pagamento único, em até 3x sem juros no cartão<br>ou à vista no Pix</p>
+      <a class="btn btn-grad" href="https://pay.hotmart.com/D108917683B" target="_blank" rel="noopener" data-cta>Garantir por R$ 47</a>
       <div style="display:flex;justify-content:center"><span class="garantia">✓ 7 dias de garantia incondicional pela Hotmart</span></div>
-      <p class="nota">Você recebe as 15 skills prontas + guia de instalação em PDF. É preciso ter conta no Claude num plano que permita instalar skills — a assinatura do Claude não está inclusa. Se não gostar, devolvemos 100% em até 7 dias, sem perguntas.</p>
+      <div class="aviso">
+        <span class="ico">💡</span>
+        <p>Funciona dentro do Claude. Você precisa de uma conta no Claude num plano que permita instalar skills. A assinatura do Claude é separada e não está inclusa nos R$ 47.</p>
+      </div>
+      <p class="nota">Você recebe as 15 skills prontas e o guia de instalação em PDF. Se não gostar, devolvemos 100% em até 7 dias, sem perguntas.</p>
+      <div class="oferta-ig"><a class="ig-link" href="https://instagram.com/laisabarth" target="_blank" rel="noopener">Ficou com dúvida? <span class="ig">Me chama no Instagram</span></a></div>
     </div>
   </div>
 </section>
@@ -356,11 +423,11 @@
     <h2 class="sec-titulo" data-reveal>Ficou com <em>dúvida?</em></h2>
     <div class="faq">
       <details data-reveal><summary>Preciso saber programar ou entender de IA? <span class="mais">+</span></summary><p>Não. Você conversa em português, do seu jeito. O guia em PDF mostra o passo a passo de instalação e, depois disso, é só pedir o que precisa numa conversa nova.</p></details>
-      <details data-reveal><summary>A assinatura do Claude está inclusa? <span class="mais">+</span></summary><p>Não. Você precisa ter uma conta no Claude num plano que permita instalar skills. O Funcionário Digital são as 15 skills + o guia — a assinatura do Claude é separada e fica com você.</p></details>
+      <details data-reveal><summary>A assinatura do Claude está inclusa? <span class="mais">+</span></summary><p>Funciona dentro do Claude. Você precisa de uma conta no Claude num plano que permita instalar skills. A assinatura do Claude é separada e não está inclusa nos R$ 47.</p></details>
       <details data-reveal><summary>É mensalidade ou pagamento único? <span class="mais">+</span></summary><p>Pagamento único de R$ 47. Você paga uma vez e as 15 skills são suas, sem cobrança recorrente da nossa parte.</p></details>
       <details data-reveal><summary>Como recebo o produto? <span class="mais">+</span></summary><p>O acesso é liberado na hora pela Hotmart assim que o pagamento é confirmado. Você baixa as skills e o guia e já começa a usar.</p></details>
       <details data-reveal><summary>E se eu não gostar? <span class="mais">+</span></summary><p>Você tem 7 dias de garantia incondicional pela Hotmart. Se não for pra você, pede o reembolso e devolvemos 100% do valor, sem perguntas.</p></details>
-      <details data-reveal><summary>Serve pro meu tipo de negócio? <span class="mais">+</span></summary><p>As skills foram feitas pensando no pequeno empresário em geral — comércio, serviços, food, salão, loja, consultório, autônomos. Como você adapta tudo conversando em português, cada skill se molda ao seu negócio.</p></details>
+      <details data-reveal><summary>Serve pro meu tipo de negócio? <span class="mais">+</span></summary><p>As skills foram feitas pensando no pequeno empresário em geral: comércio, serviços, food, salão, loja, consultório, autônomos. Como você adapta tudo conversando em português, cada skill se molda ao seu negócio.</p></details>
     </div>
   </div>
 </section>
@@ -369,22 +436,23 @@
 <section class="final">
   <div class="wrap">
     <h2 data-reveal>Chega de fazer tudo <span class="grad-text">sozinho</span></h2>
-    <p data-reveal>Por menos que um almoço, você coloca 15 especialistas pra trabalhar com você hoje. Teste por 7 dias — o risco é todo nosso.</p>
-    <a class="btn btn-grad" href="https://go.hotmart.com/D108917683B" target="_blank" rel="noopener" data-cta>Quero meu Funcionário Digital por R$ 47 →</a>
+    <p data-reveal>Por menos que um almoço, você coloca 15 especialistas pra trabalhar com você hoje. Teste por 7 dias. O risco é todo nosso.</p>
+    <a class="btn btn-grad" href="https://pay.hotmart.com/D108917683B" target="_blank" rel="noopener" data-cta>Quero meu Funcionário Digital por R$ 47</a>
     <p class="frase" data-reveal>Tecnologia boa é aquela que resolve. 💗</p>
   </div>
 </section>
 
 <footer>
   <p class="assinatura">Laisa Barth</p>
-  <p><a href="/laisabarth">Voltar pro meu perfil</a> · <a href="https://www.instagram.com/laisabarth/" target="_blank" rel="noopener">@laisabarth</a></p>
+  <div class="footer-ig"><a class="ig-link" href="https://instagram.com/laisabarth" target="_blank" rel="noopener">Ficou com dúvida? <span class="ig">Me chama no Instagram</span></a></div>
+  <p><a href="/laisabarth">Voltar pro meu perfil</a></p>
 </footer>
 
 <!-- BARRA FIXA -->
 <div class="barra" id="barra" aria-hidden="true">
   <div class="barra-in">
-    <div class="info"><b>Funcionário Digital — R$ 47</b><span>15 skills · 7 dias de garantia</span></div>
-    <a class="btn btn-grad" href="https://go.hotmart.com/D108917683B" target="_blank" rel="noopener" data-cta>Comprar →</a>
+    <div class="info"><b>Funcionário Digital. R$ 47</b><span>15 skills, 7 dias de garantia</span></div>
+    <a class="btn btn-grad" href="https://pay.hotmart.com/D108917683B" target="_blank" rel="noopener" data-cta>Comprar</a>
   </div>
 </div>
 
@@ -414,19 +482,21 @@
     els.forEach(function(el){ io.observe(el); });
   }
 
-  // Barra fixa: aparece depois do hero, some quando chega na oferta.
+  // Barra fixa: aparece depois do hero e some ao chegar na oferta,
+  // ficando escondida dali pra baixo (FAQ, CTA final e rodapé) pra
+  // não cobrir esses blocos.
   var barra = document.getElementById('barra');
   var oferta = document.getElementById('comprar');
   if (barra && !reduz) {
     var onScroll = function(){
       var y = window.scrollY || 0;
-      var perto = false;
+      var show = y > window.innerHeight * 0.7;
       if (oferta) {
-        var r = oferta.getBoundingClientRect();
-        perto = r.top < window.innerHeight && r.bottom > 0;
+        // Quando o topo da oferta sobe e se aproxima da barra, escondemos.
+        // Como a oferta vem antes do FAQ/rodapé, ela permanece escondida.
+        if (oferta.getBoundingClientRect().top < 120) show = false;
       }
-      if (y > window.innerHeight * 0.7 && !perto) barra.classList.add('show');
-      else barra.classList.remove('show');
+      barra.classList.toggle('show', show);
     };
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
