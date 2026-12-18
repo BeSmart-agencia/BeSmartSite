@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thaís Salerno — Doula e Consultora em Amamentação | Projeto Nascer USA</title>
+<meta name="description" content="Enfermeira, doula e consultora em amamentação nos EUA. Acompanhamento humanizado e baseado em evidências da gestação ao pós-parto, em português.">
+<meta property="og:title" content="Thaís Salerno — Projeto Nascer USA">
+<meta property="og:description" content="Presença, informação e cuidado real. Acompanhamento de doula e consultoria em amamentação para famílias brasileiras nos EUA.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/thaissalerno/thais-perfil.jpg">
+<meta name="theme-color" content="#3F5C6E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233F5C6E'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='24' font-weight='700' fill='%23F6F4EF' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F4EF; --bg-card:#FFFFFF;
+    --azul:#3F5C6E; --azul-claro:#6F8FA6;
+    --vinho:#8B3A3A; --terracota:#B46A5A;
+    --ink:#2B2E30; --ink-soft:#4C5456; --muted:#6B7375; --cinza:#D1D3D4;
+    --line:rgba(63,92,110,.14);
+    --raio:20px; --gutter:clamp(20px,6vw,24px);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  html,body{overflow-x:clip}
+  body{font-family:'Poppins',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.display{font-family:'Libre Baskerville',Georgia,serif;line-height:1.2;letter-spacing:-.01em}
+  img{display:block;max-width:100%;height:auto}
+  a{text-decoration:none;-webkit-tap-highlight-color:transparent}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--terracota);outline-offset:3px;border-radius:8px}
+
+  .wrap{width:100%;max-width:680px;margin:0 auto;padding:0 var(--gutter);position:relative}
+  section{padding:clamp(56px,12vw,96px) 0;position:relative}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:'Poppins',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--vinho)}
+  .eyebrow::before{content:"";width:22px;height:2px;border-radius:2px;background:var(--vinho)}
+  .sec-titulo{font-size:clamp(1.8rem,7vw,2.6rem);font-weight:700;margin:14px 0 18px;color:var(--azul);overflow-wrap:break-word}
+  .sec-titulo em{font-style:italic;color:var(--vinho)}
+  .lead{color:var(--ink-soft);font-size:1.04rem;max-width:36rem}
+
+  .card{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--raio);box-shadow:0 20px 50px -30px rgba(63,92,110,.35);transition:transform .35s cubic-bezier(.22,.61,.36,1),box-shadow .35s ease,border-color .35s ease}
+  .card:hover{transform:translateY(-6px);border-color:rgba(180,106,90,.4);box-shadow:0 28px 60px -28px rgba(63,92,110,.5)}
+
+  /* ---------- HERO ---------- */
+  .hero{overflow:hidden;padding-top:0}
+  .hero .wrap{padding-top:clamp(28px,6vw,44px)}
+  .topo{display:flex;align-items:center;justify-content:space-between;padding-bottom:18px}
+  .marca{font-family:'Libre Baskerville',serif;font-size:1.02rem;font-weight:700;color:var(--azul);letter-spacing:.02em}
+  .marca em{font-style:italic;color:var(--vinho)}
+  .marca small{display:block;font-family:'Poppins',sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.3em;color:var(--muted);margin-top:1px}
+
+  .hero-blob{position:relative;margin:10px auto 0;width:min(320px,78vw)}
+  .hero-blob::before{content:"";position:absolute;inset:-6% -10% 4% -10%;background:linear-gradient(160deg,var(--azul-claro),var(--terracota) 85%);border-radius:48% 52% 55% 45% / 55% 45% 58% 42%;z-index:0;transition:border-radius .6s ease}
+  .hero-blob img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 14%;border-radius:40% 44% 48% 40% / 48% 40% 50% 42%;box-shadow:0 30px 60px -24px rgba(63,92,110,.4);transition:transform .5s cubic-bezier(.22,.61,.36,1),border-radius .6s ease}
+  .hero-blob:hover img{transform:scale(1.035)}
+  .hero-blob:hover::before{border-radius:55% 45% 48% 52% / 48% 55% 45% 52%}
+
+  .hero-texto{text-align:center;margin-top:30px}
+  .hero h1{font-size:clamp(2rem,9vw,2.9rem);margin:10px 0 6px;color:var(--azul)}
+  .hero h1 em{font-style:italic;color:var(--vinho)}
+  .hero .cargo{font-family:'Poppins',sans-serif;font-size:clamp(1rem,4vw,1.2rem);font-weight:600;color:var(--ink-soft)}
+  .hero .tagline{font-family:'Libre Baskerville',serif;font-style:italic;font-size:1.1rem;color:var(--azul-claro);margin:16px 0 22px}
+  .botoes{display:flex;flex-direction:column;gap:12px;margin-top:10px}
+  .btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;text-align:center;font-family:'Poppins',sans-serif;font-weight:600;font-size:.98rem;line-height:1.3;border-radius:999px;padding:15px 26px;transition:transform .25s ease,box-shadow .3s ease,background .25s ease}
+  .btn:active{transform:scale(.98)}
+  .btn-primario{color:#fff;background:var(--vinho);box-shadow:0 14px 30px -10px rgba(139,58,58,.5)}
+  .btn-primario:hover{transform:translateY(-3px);box-shadow:0 18px 38px -10px rgba(139,58,58,.6)}
+  .btn-ghost{color:var(--azul);border:1.5px solid var(--azul);background:transparent}
+  .btn-ghost:hover{background:var(--azul);color:#fff;transform:translateY(-3px)}
+
+  /* ---------- SOBRE ---------- */
+  .sobre p{margin-bottom:16px;font-size:1.02rem;color:var(--ink-soft)}
+  .sobre p strong{color:var(--azul)}
+  .destaque{font-family:'Libre Baskerville',serif;font-style:italic;font-size:1.25rem;line-height:1.5;color:var(--azul);padding:26px;margin:26px 0;border-radius:18px;background:linear-gradient(135deg,rgba(111,143,166,.12),rgba(180,106,90,.08));position:relative}
+  .destaque::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:4px;background:var(--vinho)}
+  .destaque span{padding-left:16px;display:block}
+
+  /* ---------- SERVIÇOS ---------- */
+  .servicos-grid{margin-top:28px;display:grid;gap:14px}
+  .servico{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:16px}
+  .servico .icone{flex:none;width:42px;height:42px;border-radius:50%;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Libre Baskerville',serif;font-weight:700;font-size:1.05rem;transition:transform .35s ease,background .35s ease}
+  .servico:hover .icone{transform:scale(1.12) rotate(-6deg);background:var(--vinho)}
+  .servico h3{font-size:1.08rem;font-weight:700;color:var(--azul);margin-bottom:4px;font-family:'Poppins',sans-serif}
+  .servico p{color:var(--muted);font-size:.93rem;line-height:1.55}
+
+  /* ---------- FAQ ---------- */
+  .faq-lista{margin-top:28px;display:grid;gap:12px}
+  details.faq{padding:20px 22px;border-radius:16px}
+  details.faq summary{font-family:'Poppins',sans-serif;font-weight:600;color:var(--azul);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;transition:color .25s ease}
+  details.faq:hover summary{color:var(--vinho)}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";font-family:'Libre Baskerville',serif;font-size:1.3rem;color:var(--vinho);transition:transform .25s}
+  details.faq[open] summary::after{transform:rotate(45deg)}
+  details.faq p{color:var(--ink-soft);margin-top:12px;font-size:.95rem;line-height:1.6}
+
+  /* ---------- MOMENTOS (galeria) ---------- */
+  .galeria{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .galeria figure{margin:0;border-radius:16px;overflow:hidden;position:relative;aspect-ratio:1/1}
+  .galeria img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .galeria figure:hover img{transform:scale(1.06)}
+  .galeria figcaption{position:absolute;left:0;right:0;bottom:0;padding:10px 12px;font-family:'Poppins',sans-serif;font-size:.74rem;font-weight:600;color:#fff;background:linear-gradient(to top,rgba(43,46,48,.78),transparent)}
+  .galeria .wide{grid-column:span 2;aspect-ratio:16/10}
+
+  /* ---------- DEPOIMENTOS ---------- */
+  .depo-grid{margin-top:28px;display:grid;gap:16px}
+  .depo{padding:24px;border-radius:18px}
+  .depo .estrelas{color:var(--terracota);font-size:.95rem;letter-spacing:2px;margin-bottom:10px}
+  .depo p.texto{color:var(--ink-soft);font-size:.98rem;line-height:1.6;font-style:italic;margin-bottom:14px}
+  .depo .quem{display:flex;align-items:center;gap:10px}
+  .depo .quem img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid transparent;transition:border-color .3s ease,transform .3s ease}
+  .depo:hover .quem img{border-color:var(--terracota);transform:scale(1.08)}
+  .depo .autora{font-family:'Poppins',sans-serif;font-weight:600;color:var(--azul);font-size:.92rem}
+
+  /* ---------- CTA FINAL ---------- */
+  .cta-final{text-align:center}
+  .cta-final .card{padding:clamp(32px,7vw,48px);background:linear-gradient(165deg,var(--azul),#2E4656)}
+  .cta-final h2{color:#fff}
+  .cta-final p.lead{color:rgba(246,244,239,.85);margin:0 auto 26px}
+  .cta-final .botoes{align-items:center}
+  .cta-final .btn-ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+  .cta-final .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+
+  footer{text-align:center;padding:40px 24px 56px}
+  footer .assinatura{font-family:'Libre Baskerville',serif;font-style:italic;font-size:1.1rem;color:var(--azul);margin-bottom:8px}
+  footer p:last-child{color:var(--muted);font-size:.85rem}
+
+  @media(min-width:560px){
+    .botoes{flex-direction:row;justify-content:center}
+    .botoes .btn{flex:none}
+  }
+  @media(min-width:860px){
+    .wrap{max-width:900px}
+    .hero .wrap{max-width:1080px;display:grid;grid-template-columns:.95fr 1.05fr;gap:50px;align-items:center;text-align:left}
+    .topo{grid-column:1/-1}
+    .hero-blob{order:2;margin:0;width:100%;max-width:420px}
+    .hero-texto{order:1;text-align:left;margin-top:0}
+    .botoes{justify-content:flex-start}
+    .servicos-grid{grid-template-columns:1fr 1fr}
+    .depo-grid{grid-template-columns:1fr 1fr 1fr}
+    .galeria{grid-template-columns:repeat(4,1fr)}
+    .galeria .wide{grid-column:span 2}
+  }
+
+  /* ---------- MOVIMENTO ---------- */
+  .js [data-reveal]{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.61,.36,1);transition-delay:var(--d,0s)}
+  .js [data-reveal].in{opacity:1;transform:none}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .js [data-reveal]{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="topo">
+      <span class="marca">Projeto <em>Nascer</em><small>ENF. THAÍS SALERNO</small></span>
+    </div>
+    <div class="hero-blob" data-reveal>
+      <img src="/thaissalerno/thais-perfil.jpg" alt="Thaís Salerno sorrindo, cabelo cacheado, segurando um coração com as bandeiras do Brasil e dos EUA" width="900" height="1125">
+    </div>
+    <div class="hero-texto">
+      <p class="eyebrow" data-reveal>Doula · Enfermeira · Consultora em amamentação</p>
+      <h1 data-reveal>Thaís <em>Salerno</em></h1>
+      <p class="cargo" data-reveal>Educadora Perinatal — Projeto Nascer USA</p>
+      <p class="tagline" data-reveal>"Presença, informação e cuidado real."</p>
+      <div class="botoes" data-reveal>
+        <a class="btn btn-primario" href="https://wa.me/17329104511" target="_blank" rel="noopener">Me chama no WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/projetonascer.usa/" target="_blank" rel="noopener">@projetonascer.usa</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- SOBRE -->
+<section class="sobre">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Sobre mim</p>
+    <h2 class="sec-titulo" data-reveal>Cuidado que une <em>Brasil e EUA</em></h2>
+    <p data-reveal>Sou <strong>enfermeira formada no Brasil</strong>, doula, consultora em amamentação e idealizadora do <strong>Projeto Nascer USA</strong>. Acompanho famílias brasileiras nos Estados Unidos durante a gestação, o parto e o pós-parto, com uma escuta próxima, em português, no momento em que mais se precisa de alguém de confiança por perto.</p>
+    <p data-reveal>Sou mãe de três e uso essa vivência, somada à experiência profissional, para oferecer orientação clínica segura sem deixar de lado o acolhimento emocional. Meu trabalho não romantiza a maternidade — ele oferece direção e cuidado real para mães e bebês.</p>
+    <p class="destaque" data-reveal><span>Meu trabalho vai além do atendimento: é uma rede de apoio que transforma a jornada da maternidade em uma experiência mais segura, leve e confiante.</span></p>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="servicos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Como posso te ajudar</p>
+    <h2 class="sec-titulo" data-reveal>Acompanhamento <em>completo</em></h2>
+    <p class="lead" data-reveal>Suporte humanizado e baseado em evidências em cada fase — da gestação aos primeiros meses do bebê.</p>
+    <div class="servicos-grid">
+      <div class="servico card" data-reveal><span class="icone">01</span><div><h3>Suporte de Doula</h3><p>Acompanhamento emocional, físico e informativo durante a gestação, o parto e o pós-parto.</p></div></div>
+      <div class="servico card" data-reveal><span class="icone">02</span><div><h3>Consultoria em Amamentação</h3><p>Orientação prática e segura para resolver dúvidas e dificuldades do aleitamento.</p></div></div>
+      <div class="servico card" data-reveal><span class="icone">03</span><div><h3>Educação Perinatal</h3><p>Preparo para o parto com informação clara, sem romantizar o processo.</p></div></div>
+      <div class="servico card" data-reveal><span class="icone">04</span><div><h3>Furinho Humanizado</h3><p>Colocação de brincos em bebês com técnica segura e acolhedora.</p></div></div>
+      <div class="servico card" data-reveal><span class="icone">05</span><div><h3>Primeiros Socorros</h3><p>Educação prática em primeiros socorros voltada para famílias.</p></div></div>
+      <div class="servico card" data-reveal><span class="icone">06</span><div><h3>Cuidado de Família</h3><p>Programas de acompanhamento integral, da gestação aos primeiros meses do bebê.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MOMENTOS -->
+<section class="momentos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Momentos</p>
+    <h2 class="sec-titulo" data-reveal>Presença em cada <em>fase</em></h2>
+    <p class="lead" data-reveal>Atendimentos, workshops e palestras — o cuidado acontecendo de perto.</p>
+    <div class="galeria">
+      <figure data-reveal><img src="/thaissalerno/thais-cliente-aleitamento.jpg" alt="Thaís acompanhando cliente durante a amamentação" loading="lazy"><figcaption>Acompanhamento de amamentação</figcaption></figure>
+      <figure data-reveal><img src="/thaissalerno/thais-selfie-cliente.jpg" alt="Thaís com cliente durante o pós-parto" loading="lazy"><figcaption>Cuidado no pós-parto</figcaption></figure>
+      <figure class="wide" data-reveal><img src="/thaissalerno/thais-workshop.jpg" alt="Thaís conduzindo workshop sobre aleitamento materno" loading="lazy"><figcaption>Workshop de aleitamento materno</figcaption></figure>
+      <figure data-reveal><img src="/thaissalerno/thais-cliente-tape1.jpg" alt="Thaís com cliente no pós-parto" loading="lazy"><figcaption>Suporte pós-parto</figcaption></figure>
+      <figure data-reveal><img src="/thaissalerno/thais-palestra.jpg" alt="Thaís palestrando sobre maternidade" loading="lazy"><figcaption>Palestra sobre maternidade</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depoimentos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Depoimentos</p>
+    <h2 class="sec-titulo" data-reveal>Quem já viveu <em>essa jornada</em></h2>
+    <div class="depo-grid">
+      <div class="depo card" data-reveal>
+        <div class="estrelas">★★★★★</div>
+        <p class="texto">"Thaís esteve comigo durante toda a gestação, tirando minhas dúvidas e me preparando para o parto. Cuidado, atenção e presença que fizeram toda a diferença."</p>
+        <div class="quem"><img src="/thaissalerno/depo-1.jpg" alt="Ana Paula Montegrande"><p class="autora">Ana Paula Montegrande</p></div>
+      </div>
+      <div class="depo card" data-reveal>
+        <div class="estrelas">★★★★★</div>
+        <p class="texto">"Acompanhamento completo, do início ao fim. Thaís esteve presente em toda minha gestação, foi comigo para o hospital no dia do parto e ficou ao meu lado em um momento em que eu não tinha ninguém."</p>
+        <div class="quem"><img src="/thaissalerno/depo-2.jpg" alt="Juliana Santos"><p class="autora">Juliana Santos</p></div>
+      </div>
+      <div class="depo card" data-reveal>
+        <div class="estrelas">★★★★★</div>
+        <p class="texto">"Não tenho palavras para descrever o quanto Thaís fez diferença na minha gestação. Esteve comigo em cada dúvida, e no dia do parto foi ela quem me acompanhou ao hospital e ficou até o fim."</p>
+        <div class="quem"><img src="/thaissalerno/depo-3.jpg" alt="Cíntia Maria Lopes"><p class="autora">Cíntia Maria Lopes</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Dúvidas frequentes</p>
+    <h2 class="sec-titulo" data-reveal>Perguntas <em>frequentes</em></h2>
+    <div class="faq-lista">
+      <details class="faq card" data-reveal>
+        <summary>O que uma doula faz, exatamente?</summary>
+        <p>A doula oferece suporte emocional, físico e informativo durante a gestação, o parto e o pós-parto. Está ao seu lado para que você se sinta acolhida e protagonista do seu próprio parto.</p>
+      </details>
+      <details class="faq card" data-reveal>
+        <summary>Quando devo contratar uma doula?</summary>
+        <p>O acompanhamento começa ainda no pré-natal, com encontros para preparar fisicamente e emocionalmente para o parto, para chegar na hora do nascimento com muito mais confiança.</p>
+      </details>
+      <details class="faq card" data-reveal>
+        <summary>Tenho acompanhante, preciso de doula?</summary>
+        <p>Enquanto seu acompanhante oferece o afeto de quem te ama, a doula orienta, acolhe e apoia os dois durante o parto. Juntos, formam uma rede de cuidado muito mais forte.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="wrap">
+    <div class="card" data-reveal>
+      <p class="eyebrow" style="color:var(--terracota)">Vamos conversar?</p>
+      <h2 class="sec-titulo" data-reveal>Agende sua consulta.<br>Vamos viver isso <em style="color:#fff">juntas</em>.</h2>
+      <p class="lead" data-reveal>Fale comigo pelo WhatsApp e vamos entender juntas qual é o melhor cuidado para esse momento.</p>
+      <div class="botoes" data-reveal>
+        <a class="btn btn-primario" href="https://wa.me/17329104511" target="_blank" rel="noopener">Me chama no WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/projetonascer.usa/" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="assinatura">Presença, informação e cuidado real.</p>
+  <p>Thaís Salerno · Projeto Nascer USA · @projetonascer.usa</p>
+</footer>
+
+<script>
+(function(){
+  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('[data-reveal]');
+  if (reduz || !('IntersectionObserver' in window)) {
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var grupos = new Map();
+    els.forEach(function(el){
+      var pai = el.parentElement;
+      if (!grupos.has(pai)) grupos.set(pai, []);
+      grupos.get(pai).push(el);
+    });
+    grupos.forEach(function(g){
+      if (g.length > 1) g.forEach(function(el, i){
+        el.style.setProperty('--d', Math.min(i * 0.08, 0.4) + 's');
+      });
+    });
+    var io = new IntersectionObserver(function(entradas){
+      entradas.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>

@@ -11,6 +11,12 @@ const SUBDOMAIN_SUFFIX = ".besmart.com.br";
 // Precisa vir ANTES da regra genérica de subdomínio (/lp/<slug> via Supabase).
 const LAISA_HOST = "laisabarth.besmartpubli.com.br";
 
+// Landing estática da Thaís Salerno (HTML próprio em /public/thaissalerno).
+// Mesmo padrão da Laisa:
+//  - caminho:    besmartpubli.com.br/thaissalerno
+//  - subdomínio: thaissalerno.besmartpubli.com.br (requer DNS apontando p/ Vercel)
+const THAIS_HOST = "thaissalerno.besmartpubli.com.br";
+
 export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   const host = request.headers.get("host") ?? "";
@@ -35,6 +41,19 @@ export async function proxy(request: NextRequest) {
     }
     if (pathname === "/skills" || pathname === "/skills/") {
       return NextResponse.rewrite(new URL("/laisabarth/skills.html", request.url));
+    }
+    return NextResponse.next();
+  }
+
+  // Acesso por caminho: /thaissalerno -> serve o index.html da pasta estática.
+  if (pathname === "/thaissalerno" || pathname === "/thaissalerno/") {
+    return NextResponse.rewrite(new URL("/thaissalerno/index.html", request.url));
+  }
+
+  // Acesso por subdomínio: a raiz do host serve a mesma landing.
+  if (host === THAIS_HOST) {
+    if (pathname === "/") {
+      return NextResponse.rewrite(new URL("/thaissalerno/index.html", request.url));
     }
     return NextResponse.next();
   }
